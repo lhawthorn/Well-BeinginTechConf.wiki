@@ -3,7 +3,7 @@
 This wiki page is a space to collect information on talks or events that are inspirational for humans working on the Well-Being in Tech Conf Project.
 
 # Conferences
-* [Self.Conf](http://selfconference.org/)
+* [Self.Conference](http://selfconference.org/) 
 
 # Talks 
 Please try to include video links if you have them.
