@@ -15,3 +15,4 @@ Please try to include video links if you have them.
 
 # Organizations/Projects
 * [BlueHackers.org](http://bluehackers.org/)
+* [7 Cups of Tea](http://www.7cupsoftea.com/)
